@@ -1,0 +1,37 @@
+name: Core ML model validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/convert_model.py'
+      - 'tools/requirements.txt'
+      - '.github/workflows/model-validation.yml'
+      - 'Sources/ShioriApple/ModelAssets.swift'
+      - 'Sources/ShioriModelCheck/**'
+permissions:
+  contents: read
+jobs:
+  model:
+    runs-on: macos-15
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r tools/requirements.txt
+      - name: Resolve and record immutable model revision
+        run: |
+          revision=$(git ls-remote https://huggingface.co/sentence-transformers/distiluse-base-multilingual-cased-v2 HEAD | cut -f1)
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          echo "MODEL_REVISION=$revision" >> "$GITHUB_ENV"
+          echo "Model revision: $revision"
+      - run: python tools/convert_model.py --revision "$MODEL_REVISION" --out models
+      - run: swift run -c release shiori-model-check models | tee model-validation.json
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: model-validation-report
+          path: model-validation.json
+          retention-days: 7
