@@ -27,7 +27,7 @@ public actor CoreMLEmbedder: EmbeddingProvider {
         let mask = try MLMultiArray(shape:[1,128], dataType:.int32)
         for i in 0..<128 { ids[i] = NSNumber(value:tokens.ids[i]); mask[i] = NSNumber(value:tokens.mask[i]) }
         let input = try MLDictionaryFeatureProvider(dictionary:["input_ids":MLFeatureValue(multiArray:ids), "attention_mask":MLFeatureValue(multiArray:mask)])
-        let prediction = try model.prediction(from: input)
+        let prediction = try await model.prediction(from: input)
         guard let vector = prediction.featureValue(for:"embedding")?.multiArrayValue, vector.count == dimension else { throw ShioriError.invalidVector }
         return try VectorMath.normalized((0..<dimension).map { vector[$0].floatValue })
     }
