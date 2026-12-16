@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcuserstate
+__pycache__/
+.venv/
+models/
+*.mlpackage/
+*.mlmodelc/
+.DS_Store

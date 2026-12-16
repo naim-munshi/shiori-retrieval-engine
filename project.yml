@@ -1,0 +1,24 @@
+name: Shiori
+options:
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  ShioriPackage:
+    path: .
+targets:
+  Shiori:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies:
+      - package: ShioriPackage
+        product: ShioriCore
+      - package: ShioriPackage
+        product: ShioriApple
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.naim.shiori
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES

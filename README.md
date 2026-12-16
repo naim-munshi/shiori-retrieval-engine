@@ -1,17 +1,15 @@
 # Shiori — On-Device Multilingual Retrieval Engine
 
-Privacy-first document retrieval for Apple platforms. A modular Swift engine with a native iOS demonstration, local PDF ingestion, exact vector and lexical retrieval, and reproducible evaluation.
+A privacy-first Swift retrieval prototype for iOS and macOS. English/Japanese text PDFs first; scanned documents and Bengali are later phases. No network calls in the runtime.
 
-**Status:** prototype under development; no device benchmark or accuracy claim is made.
-
-## Scope
-English and Japanese text PDFs first. Bengali and scanned PDF OCR are subsequent work. No cloud runtime, account, analytics or remote document processing.
+## Build
+`swift test` (Linux/macOS; SQLite development headers required on Linux). For iOS, use Xcode 16+ and XcodeGen: run `xcodegen generate` and open Shiori.xcodeproj. The app supports lexical search without a model; semantic/hybrid modes require locally imported model assets and validated tokenizer parity. See docs/BUILD.md.
 
 ## Architecture
-Document ingestion → page-aware chunks → embedding provider → persistent index → exact cosine / BM25 → reciprocal rank fusion → cited passages. UI depends on engine, never the reverse.
+PDFKit → bounded page-aware chunks → embedding provider → SQLite transactional index → BM25 / exact cosine / RRF → cited passages. Accelerate is used on Apple platforms. UI depends on engine, never the reverse.
 
-## Quality gates
-Deterministic unit tests; persistence integrity; cancellation and bounded inputs; real model tokenizer/pooling parity; held-out retrieval evaluation; physical-device CPU/GPU/ANE profiling. See `docs/ARCHITECTURE.md`.
+## Evidence
+No measured device latency, recall, ANE residency or model-size claim yet. See docs/VALIDATION.md and docs/ARCHITECTURE.md. The synthetic fixture is a smoke test, not a quality benchmark.
 
-## License
-No third-party model is bundled. Verify model and corpus licenses before redistribution.
+## Scope and rights
+No third-party weights or external corpus are bundled. Verify licenses and pin model revisions before distribution.

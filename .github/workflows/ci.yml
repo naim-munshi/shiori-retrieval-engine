@@ -1,0 +1,29 @@
+name: Shiori CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  core:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-15]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: swift --version
+      - run: swift test
+      - run: |
+          swift run shiori-eval evaluation/smoke.json lexical
+          swift run shiori-eval evaluation/smoke.json dense
+          swift run shiori-eval evaluation/smoke.json hybrid
+  ios:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - run: xcodebuild -project Shiori.xcodeproj -scheme Shiori -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

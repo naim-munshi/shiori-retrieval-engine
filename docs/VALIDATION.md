@@ -1,0 +1,7 @@
+# Acceptance gates
+1. Swift unit tests on Linux/macOS, iOS simulator build, cancellation/transaction/malformed input tests.
+2. Pin model revision and licenses. Compare tokenizer IDs to upstream for EN/JA including Unicode, punctuation, long inputs; compare Core ML FP16 and INT8 embeddings to Python using cosine and retrieval parity. No claim until passed.
+3. Freeze separate development/test query sets (100+ judged queries, target 100 licensed PDFs). Record content hashes, page-level relevance judgments, split rules and model revision. Report per-language Recall@5, MRR@5, empty results; compare BM25/dense/hybrid under identical corpus.
+4. Physical device: model cold/warm load, p50/p95 end-to-end query latency (including tokenization and inference), indexing throughput, peak memory, model size, OS/device, power/thermal conditions. Use repeated randomized trials; report compute-unit configuration separately from measured operation placement. Xcode model performance reports and Instruments are required for residency evidence.
+5. Airplane mode, local import/search/delete/relaunch, backup exclusion, file protection, network and logging audit. Do not equate SQLite deletion with physical secure erase.
+6. Release only after Apple build, real model parity, held-out eval, physical device profile, rights review, and user-facing documentation. Current synthetic smoke fixture is not benchmark evidence.

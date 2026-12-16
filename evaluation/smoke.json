@@ -1,0 +1,52 @@
+{
+  "passages": [
+    {
+      "passage": {
+        "id": "a",
+        "documentID": "d1",
+        "title": "synthetic EN",
+        "page": 1,
+        "text": "Offline retrieval protects private documents."
+      },
+      "embedding": [
+        1,
+        0
+      ]
+    },
+    {
+      "passage": {
+        "id": "b",
+        "documentID": "d2",
+        "title": "synthetic JA",
+        "page": 1,
+        "text": "東京の大学で情報工学を学ぶ。"
+      },
+      "embedding": [
+        0,
+        1
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "text": "offline",
+      "relevant": [
+        "a"
+      ],
+      "embedding": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "情報工学",
+      "relevant": [
+        "b"
+      ],
+      "embedding": [
+        0,
+        1
+      ]
+    }
+  ]
+}
