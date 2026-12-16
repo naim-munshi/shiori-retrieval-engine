@@ -8,6 +8,9 @@ on:
       - '.github/workflows/model-validation.yml'
       - 'Sources/ShioriApple/ModelAssets.swift'
       - 'Sources/ShioriModelCheck/**'
+      - 'Sources/ShioriBenchmark/**'
+      - 'Sources/ShioriApple/Benchmark.swift'
+      - 'App/Benchmark/**'
 permissions:
   contents: read
 jobs:
@@ -20,18 +23,18 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r tools/requirements.txt
-      - name: Resolve and record immutable model revision
-        run: |
-          revision=$(git ls-remote https://huggingface.co/sentence-transformers/distiluse-base-multilingual-cased-v2 HEAD | cut -f1)
-          [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || exit 1
-          echo "MODEL_REVISION=$revision" >> "$GITHUB_ENV"
-          echo "Model revision: $revision"
+      - name: Record pinned model revision
+        run: echo "MODEL_REVISION=bfe45d0732ca50787611c0fe107ba278c7f3f889" >> "$GITHUB_ENV"
       - run: python tools/convert_model.py --revision "$MODEL_REVISION" --out models
-      - run: swift run -c release shiori-model-check models | tee model-validation.json
+      - run: set -o pipefail; swift run -c release shiori-model-check models | tee model-validation.json
+        shell: bash
+      - run: set -o pipefail; swift run -c release shiori-benchmark models App/Benchmark/fixture-v1.json | tee retrieval-benchmark.json
         shell: bash
       - uses: actions/upload-artifact@v4
         if: success()
         with:
           name: model-validation-report
-          path: model-validation.json
+          path: |
+            model-validation.json
+            retrieval-benchmark.json
           retention-days: 7

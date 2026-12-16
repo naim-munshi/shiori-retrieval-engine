@@ -7,7 +7,8 @@ let package = Package(
         .library(name: "ShioriCore", targets: ["ShioriCore"]),
         .library(name: "ShioriApple", targets: ["ShioriApple"]),
         .executable(name: "shiori-eval", targets: ["ShioriEval"]),
-        .executable(name: "shiori-model-check", targets: ["ShioriModelCheck"])
+        .executable(name: "shiori-model-check", targets: ["ShioriModelCheck"]),
+        .executable(name: "shiori-benchmark", targets: ["ShioriBenchmark"])
     ],
     targets: [
         .systemLibrary(name: "CSQLite", pkgConfig: "sqlite3", providers: [.apt(["libsqlite3-dev"])]),
@@ -15,6 +16,7 @@ let package = Package(
         .target(name: "ShioriApple", dependencies: ["ShioriCore"]),
         .executableTarget(name: "ShioriEval", dependencies: ["ShioriCore"]),
         .executableTarget(name: "ShioriModelCheck", dependencies: ["ShioriCore", "ShioriApple"]),
+        .executableTarget(name: "ShioriBenchmark", dependencies: ["ShioriCore", "ShioriApple"]),
         .testTarget(name: "ShioriCoreTests", dependencies: ["ShioriCore"])
     ]
 )

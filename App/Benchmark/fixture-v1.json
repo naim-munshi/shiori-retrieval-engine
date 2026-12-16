@@ -1,0 +1,1707 @@
+{
+  "version": "authored-en-ja-v1",
+  "passages": [
+    {
+      "id": "01-en",
+      "documentID": "01-en",
+      "title": "Original fixture 01-en — Database recovery",
+      "page": 1,
+      "text": "Restore the database from a verified snapshot, replay transaction logs, and check table integrity before admitting writes.",
+      "language": "en"
+    },
+    {
+      "id": "01-ja",
+      "documentID": "01-ja",
+      "title": "Original fixture 01-ja — Database recovery",
+      "page": 1,
+      "text": "検証済みのスナップショットからデータベースを復元し、取引ログを再生してテーブルの整合性を確認してから書き込みを再開する。",
+      "language": "ja"
+    },
+    {
+      "id": "01-decoy-en",
+      "documentID": "01-decoy-en",
+      "title": "Original fixture 01-decoy-en — Database recovery",
+      "page": 1,
+      "text": "Database query plans are inspected to reduce slow joins; no restoration is performed.",
+      "language": "en"
+    },
+    {
+      "id": "01-decoy-ja",
+      "documentID": "01-decoy-ja",
+      "title": "Original fixture 01-decoy-ja — Database recovery",
+      "page": 1,
+      "text": "データベースの結合処理を高速化するために実行計画を調べる。",
+      "language": "ja"
+    },
+    {
+      "id": "02-en",
+      "documentID": "02-en",
+      "title": "Original fixture 02-en — Battery care",
+      "page": 1,
+      "text": "Keep the battery cool and avoid prolonged storage at a full charge. Store near half charge for long absences.",
+      "language": "en"
+    },
+    {
+      "id": "02-ja",
+      "documentID": "02-ja",
+      "title": "Original fixture 02-ja — Battery care",
+      "page": 1,
+      "text": "電池は高温を避け、満充電のまま長期間放置しない。長期保管では半分程度の充電を維持する。",
+      "language": "ja"
+    },
+    {
+      "id": "02-decoy-en",
+      "documentID": "02-decoy-en",
+      "title": "Original fixture 02-decoy-en — Battery care",
+      "page": 1,
+      "text": "Battery capacity is measured during a controlled discharge test.",
+      "language": "en"
+    },
+    {
+      "id": "02-decoy-ja",
+      "documentID": "02-decoy-ja",
+      "title": "Original fixture 02-decoy-ja — Battery care",
+      "page": 1,
+      "text": "一定条件で放電して電池の容量を測定する。",
+      "language": "ja"
+    },
+    {
+      "id": "03-en",
+      "documentID": "03-en",
+      "title": "Original fixture 03-en — Library loans",
+      "page": 1,
+      "text": "Books may be renewed twice unless another reader has reserved them; overdue items cannot be renewed online.",
+      "language": "en"
+    },
+    {
+      "id": "03-ja",
+      "documentID": "03-ja",
+      "title": "Original fixture 03-ja — Library loans",
+      "page": 1,
+      "text": "貸出図書は予約者がいなければ二回延長できる。返却期限を過ぎた本はオンラインで延長できない。",
+      "language": "ja"
+    },
+    {
+      "id": "03-decoy-en",
+      "documentID": "03-decoy-en",
+      "title": "Original fixture 03-decoy-en — Library loans",
+      "page": 1,
+      "text": "Library visitors can reserve a study room for two hours.",
+      "language": "en"
+    },
+    {
+      "id": "03-decoy-ja",
+      "documentID": "03-decoy-ja",
+      "title": "Original fixture 03-decoy-ja — Library loans",
+      "page": 1,
+      "text": "図書館の自習室は二時間予約できる。",
+      "language": "ja"
+    },
+    {
+      "id": "04-en",
+      "documentID": "04-en",
+      "title": "Original fixture 04-en — Water leak",
+      "page": 1,
+      "text": "Close the main water shutoff, move valuables away from the leak, and contact building maintenance.",
+      "language": "en"
+    },
+    {
+      "id": "04-ja",
+      "documentID": "04-ja",
+      "title": "Original fixture 04-ja — Water leak",
+      "page": 1,
+      "text": "水漏れが起きたら元栓を閉め、貴重品を離して、建物の管理担当者に連絡する。",
+      "language": "ja"
+    },
+    {
+      "id": "04-decoy-en",
+      "documentID": "04-decoy-en",
+      "title": "Original fixture 04-decoy-en — Water leak",
+      "page": 1,
+      "text": "A water meter records household consumption for monthly billing.",
+      "language": "en"
+    },
+    {
+      "id": "04-decoy-ja",
+      "documentID": "04-decoy-ja",
+      "title": "Original fixture 04-decoy-ja — Water leak",
+      "page": 1,
+      "text": "水道メーターは毎月の使用量を記録する。",
+      "language": "ja"
+    },
+    {
+      "id": "05-en",
+      "documentID": "05-en",
+      "title": "Original fixture 05-en — Password reset",
+      "page": 1,
+      "text": "Use the verified recovery email and a one-time code to reset credentials; invalidate all old sessions afterward.",
+      "language": "en"
+    },
+    {
+      "id": "05-ja",
+      "documentID": "05-ja",
+      "title": "Original fixture 05-ja — Password reset",
+      "page": 1,
+      "text": "確認済みの復旧用メールと一回限りのコードで認証情報を再設定し、古いセッションをすべて無効にする。",
+      "language": "ja"
+    },
+    {
+      "id": "05-decoy-en",
+      "documentID": "05-decoy-en",
+      "title": "Original fixture 05-decoy-en — Password reset",
+      "page": 1,
+      "text": "Password managers generate long random credentials for new accounts.",
+      "language": "en"
+    },
+    {
+      "id": "05-decoy-ja",
+      "documentID": "05-decoy-ja",
+      "title": "Original fixture 05-decoy-ja — Password reset",
+      "page": 1,
+      "text": "パスワード管理ツールは新規アカウント用の長い乱数文字列を生成する。",
+      "language": "ja"
+    },
+    {
+      "id": "06-en",
+      "documentID": "06-en",
+      "title": "Original fixture 06-en — Seed germination",
+      "page": 1,
+      "text": "Sow seeds in moist soil, maintain stable warmth, and avoid waterlogging until sprouts appear.",
+      "language": "en"
+    },
+    {
+      "id": "06-ja",
+      "documentID": "06-ja",
+      "title": "Original fixture 06-ja — Seed germination",
+      "page": 1,
+      "text": "種を湿った土にまき、発芽まで温度を安定させて過度な水分を避ける。",
+      "language": "ja"
+    },
+    {
+      "id": "06-decoy-en",
+      "documentID": "06-decoy-en",
+      "title": "Original fixture 06-decoy-en — Seed germination",
+      "page": 1,
+      "text": "Mature plants are pruned after flowering to shape their branches.",
+      "language": "en"
+    },
+    {
+      "id": "06-decoy-ja",
+      "documentID": "06-decoy-ja",
+      "title": "Original fixture 06-decoy-ja — Seed germination",
+      "page": 1,
+      "text": "成長した植物は開花後に枝を剪定して形を整える。",
+      "language": "ja"
+    },
+    {
+      "id": "07-en",
+      "documentID": "07-en",
+      "title": "Original fixture 07-en — Meeting minutes",
+      "page": 1,
+      "text": "Record decisions, assigned owners, and deadlines; distribute the minutes to attendees for corrections.",
+      "language": "en"
+    },
+    {
+      "id": "07-ja",
+      "documentID": "07-ja",
+      "title": "Original fixture 07-ja — Meeting minutes",
+      "page": 1,
+      "text": "議事録には決定事項、担当者、期限を記載し、出席者に共有して修正を受け付ける。",
+      "language": "ja"
+    },
+    {
+      "id": "07-decoy-en",
+      "documentID": "07-decoy-en",
+      "title": "Original fixture 07-decoy-en — Meeting minutes",
+      "page": 1,
+      "text": "Meeting rooms can be booked from a shared scheduling calendar.",
+      "language": "en"
+    },
+    {
+      "id": "07-decoy-ja",
+      "documentID": "07-decoy-ja",
+      "title": "Original fixture 07-decoy-ja — Meeting minutes",
+      "page": 1,
+      "text": "会議室は共有カレンダーから予約できる。",
+      "language": "ja"
+    },
+    {
+      "id": "08-en",
+      "documentID": "08-en",
+      "title": "Original fixture 08-en — Bicycle brakes",
+      "page": 1,
+      "text": "Inspect brake pads for wear and test stopping response at low speed before riding in traffic.",
+      "language": "en"
+    },
+    {
+      "id": "08-ja",
+      "documentID": "08-ja",
+      "title": "Original fixture 08-ja — Bicycle brakes",
+      "page": 1,
+      "text": "ブレーキパッドの摩耗を確認し、車道に出る前に低速で制動反応を試す。",
+      "language": "ja"
+    },
+    {
+      "id": "08-decoy-en",
+      "documentID": "08-decoy-en",
+      "title": "Original fixture 08-decoy-en — Bicycle brakes",
+      "page": 1,
+      "text": "Bicycle tire pressure is checked against the range printed on the sidewall.",
+      "language": "en"
+    },
+    {
+      "id": "08-decoy-ja",
+      "documentID": "08-decoy-ja",
+      "title": "Original fixture 08-decoy-ja — Bicycle brakes",
+      "page": 1,
+      "text": "自転車のタイヤ空気圧は側面の指定範囲に合わせる。",
+      "language": "ja"
+    },
+    {
+      "id": "09-en",
+      "documentID": "09-en",
+      "title": "Original fixture 09-en — Cooking rice",
+      "page": 1,
+      "text": "Rinse the rice, add measured water, cook with the lid closed, and rest it briefly before serving.",
+      "language": "en"
+    },
+    {
+      "id": "09-ja",
+      "documentID": "09-ja",
+      "title": "Original fixture 09-ja — Cooking rice",
+      "page": 1,
+      "text": "米を研ぎ、計量した水を加えてふたを閉じて炊き、配膳前に少し蒸らす。",
+      "language": "ja"
+    },
+    {
+      "id": "09-decoy-en",
+      "documentID": "09-decoy-en",
+      "title": "Original fixture 09-decoy-en — Cooking rice",
+      "page": 1,
+      "text": "Cooked rice should be cooled promptly before refrigerated storage.",
+      "language": "en"
+    },
+    {
+      "id": "09-decoy-ja",
+      "documentID": "09-decoy-ja",
+      "title": "Original fixture 09-decoy-ja — Cooking rice",
+      "page": 1,
+      "text": "炊いた米は冷蔵保存の前に速やかに冷ます。",
+      "language": "ja"
+    },
+    {
+      "id": "10-en",
+      "documentID": "10-en",
+      "title": "Original fixture 10-en — Museum conservation",
+      "page": 1,
+      "text": "Keep paper artifacts away from direct sunlight and use stable humidity to limit fading and deformation.",
+      "language": "en"
+    },
+    {
+      "id": "10-ja",
+      "documentID": "10-ja",
+      "title": "Original fixture 10-ja — Museum conservation",
+      "page": 1,
+      "text": "紙の収蔵品は直射日光を避け、湿度を一定に保って退色と変形を抑える。",
+      "language": "ja"
+    },
+    {
+      "id": "10-decoy-en",
+      "documentID": "10-decoy-en",
+      "title": "Original fixture 10-decoy-en — Museum conservation",
+      "page": 1,
+      "text": "Museum tickets are available at the entrance and may be purchased online.",
+      "language": "en"
+    },
+    {
+      "id": "10-decoy-ja",
+      "documentID": "10-decoy-ja",
+      "title": "Original fixture 10-decoy-ja — Museum conservation",
+      "page": 1,
+      "text": "博物館の入場券は入口やオンラインで購入できる。",
+      "language": "ja"
+    },
+    {
+      "id": "11-en",
+      "documentID": "11-en",
+      "title": "Original fixture 11-en — Software rollback",
+      "page": 1,
+      "text": "If a new release fails health checks, route traffic back to the previous stable version and preserve logs.",
+      "language": "en"
+    },
+    {
+      "id": "11-ja",
+      "documentID": "11-ja",
+      "title": "Original fixture 11-ja — Software rollback",
+      "page": 1,
+      "text": "新しいリリースが健全性検査に失敗したら、通信を以前の安定版に戻し、ログを保存する。",
+      "language": "ja"
+    },
+    {
+      "id": "11-decoy-en",
+      "documentID": "11-decoy-en",
+      "title": "Original fixture 11-decoy-en — Software rollback",
+      "page": 1,
+      "text": "Release notes describe newly added software features to customers.",
+      "language": "en"
+    },
+    {
+      "id": "11-decoy-ja",
+      "documentID": "11-decoy-ja",
+      "title": "Original fixture 11-decoy-ja — Software rollback",
+      "page": 1,
+      "text": "リリースノートは追加された機能を利用者に説明する。",
+      "language": "ja"
+    },
+    {
+      "id": "12-en",
+      "documentID": "12-en",
+      "title": "Original fixture 12-en — Train disruption",
+      "page": 1,
+      "text": "During a service interruption, consult official announcements and use the designated alternative route or refund process.",
+      "language": "en"
+    },
+    {
+      "id": "12-ja",
+      "documentID": "12-ja",
+      "title": "Original fixture 12-ja — Train disruption",
+      "page": 1,
+      "text": "運行停止時は公式案内を確認し、指定された振替経路や払い戻し手続きに従う。",
+      "language": "ja"
+    },
+    {
+      "id": "12-decoy-en",
+      "documentID": "12-decoy-en",
+      "title": "Original fixture 12-decoy-en — Train disruption",
+      "page": 1,
+      "text": "Train timetables list ordinary departure and arrival times.",
+      "language": "en"
+    },
+    {
+      "id": "12-decoy-ja",
+      "documentID": "12-decoy-ja",
+      "title": "Original fixture 12-decoy-ja — Train disruption",
+      "page": 1,
+      "text": "鉄道の時刻表は通常の発着時刻を掲載する。",
+      "language": "ja"
+    },
+    {
+      "id": "13-en",
+      "documentID": "13-en",
+      "title": "Original fixture 13-en — Lab sample labels",
+      "page": 1,
+      "text": "Label each sample with a unique identifier, collection date, and storage condition before placing it in the cabinet.",
+      "language": "en"
+    },
+    {
+      "id": "13-ja",
+      "documentID": "13-ja",
+      "title": "Original fixture 13-ja — Lab sample labels",
+      "page": 1,
+      "text": "試料は保管前に固有識別子、採取日、保存条件をラベルに記載する。",
+      "language": "ja"
+    },
+    {
+      "id": "13-decoy-en",
+      "documentID": "13-decoy-en",
+      "title": "Original fixture 13-decoy-en — Lab sample labels",
+      "page": 1,
+      "text": "Laboratory cabinets are cleaned according to the weekly maintenance rota.",
+      "language": "en"
+    },
+    {
+      "id": "13-decoy-ja",
+      "documentID": "13-decoy-ja",
+      "title": "Original fixture 13-decoy-ja — Lab sample labels",
+      "page": 1,
+      "text": "実験室の棚は週ごとの清掃当番表に従って清掃する。",
+      "language": "ja"
+    },
+    {
+      "id": "14-en",
+      "documentID": "14-en",
+      "title": "Original fixture 14-en — Accessibility captions",
+      "page": 1,
+      "text": "Provide accurate synchronized captions for spoken audio and meaningful sound cues; review automated transcripts.",
+      "language": "en"
+    },
+    {
+      "id": "14-ja",
+      "documentID": "14-ja",
+      "title": "Original fixture 14-ja — Accessibility captions",
+      "page": 1,
+      "text": "音声には正確で同期した字幕と重要な効果音の説明を用意し、自動文字起こしを確認する。",
+      "language": "ja"
+    },
+    {
+      "id": "14-decoy-en",
+      "documentID": "14-decoy-en",
+      "title": "Original fixture 14-decoy-en — Accessibility captions",
+      "page": 1,
+      "text": "Video resolution controls the sharpness of the displayed picture.",
+      "language": "en"
+    },
+    {
+      "id": "14-decoy-ja",
+      "documentID": "14-decoy-ja",
+      "title": "Original fixture 14-decoy-ja — Accessibility captions",
+      "page": 1,
+      "text": "動画の解像度は表示される映像の鮮明さを左右する。",
+      "language": "ja"
+    },
+    {
+      "id": "15-en",
+      "documentID": "15-en",
+      "title": "Original fixture 15-en — Expense reimbursement",
+      "page": 1,
+      "text": "Submit an itemized receipt and business purpose; the approver verifies policy compliance before reimbursement.",
+      "language": "en"
+    },
+    {
+      "id": "15-ja",
+      "documentID": "15-ja",
+      "title": "Original fixture 15-ja — Expense reimbursement",
+      "page": 1,
+      "text": "明細付き領収書と業務上の目的を提出し、承認者が規定への適合を確認して精算する。",
+      "language": "ja"
+    },
+    {
+      "id": "15-decoy-en",
+      "documentID": "15-decoy-en",
+      "title": "Original fixture 15-decoy-en — Expense reimbursement",
+      "page": 1,
+      "text": "The annual budget allocates expected spending to departments.",
+      "language": "en"
+    },
+    {
+      "id": "15-decoy-ja",
+      "documentID": "15-decoy-ja",
+      "title": "Original fixture 15-decoy-ja — Expense reimbursement",
+      "page": 1,
+      "text": "年間予算は部門ごとの予定支出を配分する。",
+      "language": "ja"
+    },
+    {
+      "id": "16-en",
+      "documentID": "16-en",
+      "title": "Original fixture 16-en — File checksum",
+      "page": 1,
+      "text": "Compute a cryptographic digest before transfer and compare it with the digest of the received file.",
+      "language": "en"
+    },
+    {
+      "id": "16-ja",
+      "documentID": "16-ja",
+      "title": "Original fixture 16-ja — File checksum",
+      "page": 1,
+      "text": "転送前に暗号学的ハッシュ値を計算し、受信したファイルの値と比較する。",
+      "language": "ja"
+    },
+    {
+      "id": "16-decoy-en",
+      "documentID": "16-decoy-en",
+      "title": "Original fixture 16-decoy-en — File checksum",
+      "page": 1,
+      "text": "File compression reduces the amount of disk space needed for archives.",
+      "language": "en"
+    },
+    {
+      "id": "16-decoy-ja",
+      "documentID": "16-decoy-ja",
+      "title": "Original fixture 16-decoy-ja — File checksum",
+      "page": 1,
+      "text": "ファイル圧縮はアーカイブの必要容量を削減する。",
+      "language": "ja"
+    },
+    {
+      "id": "17-en",
+      "documentID": "17-en",
+      "title": "Original fixture 17-en — Classroom ventilation",
+      "page": 1,
+      "text": "Open windows when safe and use the ventilation system to maintain fresh air during occupied periods.",
+      "language": "en"
+    },
+    {
+      "id": "17-ja",
+      "documentID": "17-ja",
+      "title": "Original fixture 17-ja — Classroom ventilation",
+      "page": 1,
+      "text": "安全な場合は窓を開け、在室中に換気設備を使って新鮮な空気を保つ。",
+      "language": "ja"
+    },
+    {
+      "id": "17-decoy-en",
+      "documentID": "17-decoy-en",
+      "title": "Original fixture 17-decoy-en — Classroom ventilation",
+      "page": 1,
+      "text": "Classroom projectors display slides and require periodic lamp checks.",
+      "language": "en"
+    },
+    {
+      "id": "17-decoy-ja",
+      "documentID": "17-decoy-ja",
+      "title": "Original fixture 17-decoy-ja — Classroom ventilation",
+      "page": 1,
+      "text": "教室の投影機はスライドを映し、定期的なランプ点検が必要である。",
+      "language": "ja"
+    },
+    {
+      "id": "18-en",
+      "documentID": "18-en",
+      "title": "Original fixture 18-en — Bookbinding repair",
+      "page": 1,
+      "text": "Support a detached cover without adhesive tape and refer brittle pages to a trained conservator.",
+      "language": "en"
+    },
+    {
+      "id": "18-ja",
+      "documentID": "18-ja",
+      "title": "Original fixture 18-ja — Bookbinding repair",
+      "page": 1,
+      "text": "外れた表紙は粘着テープを使わず支持し、もろいページは専門の修復担当者に相談する。",
+      "language": "ja"
+    },
+    {
+      "id": "18-decoy-en",
+      "documentID": "18-decoy-en",
+      "title": "Original fixture 18-decoy-en — Bookbinding repair",
+      "page": 1,
+      "text": "Book covers use typography and illustrations to attract readers.",
+      "language": "en"
+    },
+    {
+      "id": "18-decoy-ja",
+      "documentID": "18-decoy-ja",
+      "title": "Original fixture 18-decoy-ja — Bookbinding repair",
+      "page": 1,
+      "text": "本の表紙には読者を引きつける文字やイラストが使われる。",
+      "language": "ja"
+    },
+    {
+      "id": "19-en",
+      "documentID": "19-en",
+      "title": "Original fixture 19-en — Camera focus",
+      "page": 1,
+      "text": "Use a stationary subject, select a focus point, and verify sharpness at magnified preview before recording.",
+      "language": "en"
+    },
+    {
+      "id": "19-ja",
+      "documentID": "19-ja",
+      "title": "Original fixture 19-ja — Camera focus",
+      "page": 1,
+      "text": "静止した被写体を使い、測距点を選び、撮影前に拡大表示で鮮明さを確認する。",
+      "language": "ja"
+    },
+    {
+      "id": "19-decoy-en",
+      "documentID": "19-decoy-en",
+      "title": "Original fixture 19-decoy-en — Camera focus",
+      "page": 1,
+      "text": "Camera exposure is controlled by aperture, shutter speed, and sensitivity.",
+      "language": "en"
+    },
+    {
+      "id": "19-decoy-ja",
+      "documentID": "19-decoy-ja",
+      "title": "Original fixture 19-decoy-ja — Camera focus",
+      "page": 1,
+      "text": "カメラの露出は絞り、シャッター速度、感度で制御する。",
+      "language": "ja"
+    },
+    {
+      "id": "20-en",
+      "documentID": "20-en",
+      "title": "Original fixture 20-en — Parcel return",
+      "page": 1,
+      "text": "Place the item in its original packaging if available, attach the return label, and keep the carrier receipt.",
+      "language": "en"
+    },
+    {
+      "id": "20-ja",
+      "documentID": "20-ja",
+      "title": "Original fixture 20-ja — Parcel return",
+      "page": 1,
+      "text": "可能なら元の梱包に商品を入れ、返品用ラベルを貼り、配送業者の受領証を保管する。",
+      "language": "ja"
+    },
+    {
+      "id": "20-decoy-en",
+      "documentID": "20-decoy-en",
+      "title": "Original fixture 20-decoy-en — Parcel return",
+      "page": 1,
+      "text": "Parcel tracking shows the latest delivery scan and estimated arrival.",
+      "language": "en"
+    },
+    {
+      "id": "20-decoy-ja",
+      "documentID": "20-decoy-ja",
+      "title": "Original fixture 20-decoy-ja — Parcel return",
+      "page": 1,
+      "text": "荷物追跡は最新の配送記録と到着予定を示す。",
+      "language": "ja"
+    },
+    {
+      "id": "21-en",
+      "documentID": "21-en",
+      "title": "Original fixture 21-en — Research randomization",
+      "page": 1,
+      "text": "Assign participants using a reproducible random sequence before enrollment outcomes are known, and conceal allocation where possible.",
+      "language": "en"
+    },
+    {
+      "id": "21-ja",
+      "documentID": "21-ja",
+      "title": "Original fixture 21-ja — Research randomization",
+      "page": 1,
+      "text": "結果を知る前に再現可能な乱数列で参加者を割り付け、可能な限り割付を隠す。",
+      "language": "ja"
+    },
+    {
+      "id": "21-decoy-en",
+      "documentID": "21-decoy-en",
+      "title": "Original fixture 21-decoy-en — Research randomization",
+      "page": 1,
+      "text": "Research summaries describe the study aims and key findings to readers.",
+      "language": "en"
+    },
+    {
+      "id": "21-decoy-ja",
+      "documentID": "21-decoy-ja",
+      "title": "Original fixture 21-decoy-ja — Research randomization",
+      "page": 1,
+      "text": "研究概要は目的と主要な結果を読者に説明する。",
+      "language": "ja"
+    },
+    {
+      "id": "22-en",
+      "documentID": "22-en",
+      "title": "Original fixture 22-en — Laptop screen cleaning",
+      "page": 1,
+      "text": "Turn off the device and wipe the display gently with a soft lint-free cloth; do not spray liquid directly onto the panel.",
+      "language": "en"
+    },
+    {
+      "id": "22-ja",
+      "documentID": "22-ja",
+      "title": "Original fixture 22-ja — Laptop screen cleaning",
+      "page": 1,
+      "text": "端末の電源を切り、柔らかい毛羽の出ない布で画面を拭く。液体をパネルに直接吹きかけない。",
+      "language": "ja"
+    },
+    {
+      "id": "22-decoy-en",
+      "documentID": "22-decoy-en",
+      "title": "Original fixture 22-decoy-en — Laptop screen cleaning",
+      "page": 1,
+      "text": "Laptop display brightness is adjusted to match ambient lighting.",
+      "language": "en"
+    },
+    {
+      "id": "22-decoy-ja",
+      "documentID": "22-decoy-ja",
+      "title": "Original fixture 22-decoy-ja — Laptop screen cleaning",
+      "page": 1,
+      "text": "ノートパソコンの画面輝度は周囲の明るさに合わせて調整する。",
+      "language": "ja"
+    },
+    {
+      "id": "23-en",
+      "documentID": "23-en",
+      "title": "Original fixture 23-en — Public speaking rehearsal",
+      "page": 1,
+      "text": "Practice the talk aloud with a timer and record a rehearsal to identify unclear transitions and pacing.",
+      "language": "en"
+    },
+    {
+      "id": "23-ja",
+      "documentID": "23-ja",
+      "title": "Original fixture 23-ja — Public speaking rehearsal",
+      "page": 1,
+      "text": "発表を声に出して時間を測り、練習を録音して不明瞭なつなぎや話す速さを確認する。",
+      "language": "ja"
+    },
+    {
+      "id": "23-decoy-en",
+      "documentID": "23-decoy-en",
+      "title": "Original fixture 23-decoy-en — Public speaking rehearsal",
+      "page": 1,
+      "text": "Presentation slide templates organize titles and supporting images.",
+      "language": "en"
+    },
+    {
+      "id": "23-decoy-ja",
+      "documentID": "23-decoy-ja",
+      "title": "Original fixture 23-decoy-ja — Public speaking rehearsal",
+      "page": 1,
+      "text": "発表用テンプレートは見出しと補助画像を整理する。",
+      "language": "ja"
+    },
+    {
+      "id": "24-en",
+      "documentID": "24-en",
+      "title": "Original fixture 24-en — Refrigerator power outage",
+      "page": 1,
+      "text": "Keep refrigerator doors closed during an outage and assess perishable food using documented temperature and food safety guidance.",
+      "language": "en"
+    },
+    {
+      "id": "24-ja",
+      "documentID": "24-ja",
+      "title": "Original fixture 24-ja — Refrigerator power outage",
+      "page": 1,
+      "text": "停電中は冷蔵庫の扉を閉めたままにし、記録した温度と食品安全の指針で生鮮食品を判断する。",
+      "language": "ja"
+    },
+    {
+      "id": "24-decoy-en",
+      "documentID": "24-decoy-en",
+      "title": "Original fixture 24-decoy-en — Refrigerator power outage",
+      "page": 1,
+      "text": "Refrigerator shelves are cleaned periodically to prevent spills accumulating.",
+      "language": "en"
+    },
+    {
+      "id": "24-decoy-ja",
+      "documentID": "24-decoy-ja",
+      "title": "Original fixture 24-decoy-ja — Refrigerator power outage",
+      "page": 1,
+      "text": "冷蔵庫の棚は汚れがたまらないよう定期的に清掃する。",
+      "language": "ja"
+    },
+    {
+      "id": "25-en",
+      "documentID": "25-en",
+      "title": "Original fixture 25-en — Network diagnosis",
+      "page": 1,
+      "text": "Check the local interface, gateway reachability, and DNS resolution in sequence to isolate connectivity failures.",
+      "language": "en"
+    },
+    {
+      "id": "25-ja",
+      "documentID": "25-ja",
+      "title": "Original fixture 25-ja — Network diagnosis",
+      "page": 1,
+      "text": "接続障害の切り分けでは端末のインターフェース、ゲートウェイ到達性、DNS名前解決を順番に確認する。",
+      "language": "ja"
+    },
+    {
+      "id": "25-decoy-en",
+      "documentID": "25-decoy-en",
+      "title": "Original fixture 25-decoy-en — Network diagnosis",
+      "page": 1,
+      "text": "Network usage reports summarize monthly transferred data volumes.",
+      "language": "en"
+    },
+    {
+      "id": "25-decoy-ja",
+      "documentID": "25-decoy-ja",
+      "title": "Original fixture 25-decoy-ja — Network diagnosis",
+      "page": 1,
+      "text": "ネットワーク利用報告は月間転送データ量を集計する。",
+      "language": "ja"
+    }
+  ],
+  "queries": [
+    {
+      "id": "01-q1",
+      "text": "How do we recover stored records after an outage?",
+      "language": "en",
+      "relevant": [
+        "01-en",
+        "01-ja"
+      ]
+    },
+    {
+      "id": "01-q2",
+      "text": "What must happen before accepting new writes after a crash?",
+      "language": "en",
+      "relevant": [
+        "01-en",
+        "01-ja"
+      ]
+    },
+    {
+      "id": "01-q3",
+      "text": "障害後に保存済みデータを戻す手順は？",
+      "language": "ja",
+      "relevant": [
+        "01-en",
+        "01-ja"
+      ]
+    },
+    {
+      "id": "01-q4",
+      "text": "復旧時に書き込みを再開する前の確認事項は？",
+      "language": "ja",
+      "relevant": [
+        "01-en",
+        "01-ja"
+      ]
+    },
+    {
+      "id": "02-q1",
+      "text": "How should I store a device unused for months?",
+      "language": "en",
+      "relevant": [
+        "02-en",
+        "02-ja"
+      ]
+    },
+    {
+      "id": "02-q2",
+      "text": "What conditions reduce battery aging during storage?",
+      "language": "en",
+      "relevant": [
+        "02-en",
+        "02-ja"
+      ]
+    },
+    {
+      "id": "02-q3",
+      "text": "数か月使わない端末はどう保管する？",
+      "language": "ja",
+      "relevant": [
+        "02-en",
+        "02-ja"
+      ]
+    },
+    {
+      "id": "02-q4",
+      "text": "電池の長期劣化を抑える方法は？",
+      "language": "ja",
+      "relevant": [
+        "02-en",
+        "02-ja"
+      ]
+    },
+    {
+      "id": "03-q1",
+      "text": "Can I extend the return date of a borrowed book?",
+      "language": "en",
+      "relevant": [
+        "03-en",
+        "03-ja"
+      ]
+    },
+    {
+      "id": "03-q2",
+      "text": "When is renewing a loan prohibited?",
+      "language": "en",
+      "relevant": [
+        "03-en",
+        "03-ja"
+      ]
+    },
+    {
+      "id": "03-q3",
+      "text": "借りた本の返却期限は延ばせる？",
+      "language": "ja",
+      "relevant": [
+        "03-en",
+        "03-ja"
+      ]
+    },
+    {
+      "id": "03-q4",
+      "text": "貸出延長ができない条件は何？",
+      "language": "ja",
+      "relevant": [
+        "03-en",
+        "03-ja"
+      ]
+    },
+    {
+      "id": "04-q1",
+      "text": "What should a tenant do when a pipe bursts?",
+      "language": "en",
+      "relevant": [
+        "04-en",
+        "04-ja"
+      ]
+    },
+    {
+      "id": "04-q2",
+      "text": "How can further flooding be limited immediately?",
+      "language": "en",
+      "relevant": [
+        "04-en",
+        "04-ja"
+      ]
+    },
+    {
+      "id": "04-q3",
+      "text": "配管が破損して浸水したら何をする？",
+      "language": "ja",
+      "relevant": [
+        "04-en",
+        "04-ja"
+      ]
+    },
+    {
+      "id": "04-q4",
+      "text": "漏水をすぐに抑える初動は？",
+      "language": "ja",
+      "relevant": [
+        "04-en",
+        "04-ja"
+      ]
+    },
+    {
+      "id": "05-q1",
+      "text": "I forgot my login; how do I regain access securely?",
+      "language": "en",
+      "relevant": [
+        "05-en",
+        "05-ja"
+      ]
+    },
+    {
+      "id": "05-q2",
+      "text": "What happens to existing sessions after recovering an account?",
+      "language": "en",
+      "relevant": [
+        "05-en",
+        "05-ja"
+      ]
+    },
+    {
+      "id": "05-q3",
+      "text": "ログイン情報を忘れた場合の安全な復旧方法は？",
+      "language": "ja",
+      "relevant": [
+        "05-en",
+        "05-ja"
+      ]
+    },
+    {
+      "id": "05-q4",
+      "text": "アカウント復旧後、既存のログイン状態はどうする？",
+      "language": "ja",
+      "relevant": [
+        "05-en",
+        "05-ja"
+      ]
+    },
+    {
+      "id": "06-q1",
+      "text": "What conditions help seedlings emerge?",
+      "language": "en",
+      "relevant": [
+        "06-en",
+        "06-ja"
+      ]
+    },
+    {
+      "id": "06-q2",
+      "text": "How do I care for planted seeds before shoots appear?",
+      "language": "en",
+      "relevant": [
+        "06-en",
+        "06-ja"
+      ]
+    },
+    {
+      "id": "06-q3",
+      "text": "芽が出るために必要な環境は？",
+      "language": "ja",
+      "relevant": [
+        "06-en",
+        "06-ja"
+      ]
+    },
+    {
+      "id": "06-q4",
+      "text": "発芽するまで種をどう管理する？",
+      "language": "ja",
+      "relevant": [
+        "06-en",
+        "06-ja"
+      ]
+    },
+    {
+      "id": "07-q1",
+      "text": "What should a written record of a meeting contain?",
+      "language": "en",
+      "relevant": [
+        "07-en",
+        "07-ja"
+      ]
+    },
+    {
+      "id": "07-q2",
+      "text": "How do we circulate agreed actions after a discussion?",
+      "language": "en",
+      "relevant": [
+        "07-en",
+        "07-ja"
+      ]
+    },
+    {
+      "id": "07-q3",
+      "text": "会議の記録には何を書く？",
+      "language": "ja",
+      "relevant": [
+        "07-en",
+        "07-ja"
+      ]
+    },
+    {
+      "id": "07-q4",
+      "text": "話し合い後の決定内容をどう共有する？",
+      "language": "ja",
+      "relevant": [
+        "07-en",
+        "07-ja"
+      ]
+    },
+    {
+      "id": "08-q1",
+      "text": "How can I check a bicycle stops safely?",
+      "language": "en",
+      "relevant": [
+        "08-en",
+        "08-ja"
+      ]
+    },
+    {
+      "id": "08-q2",
+      "text": "What inspection is needed before entering a busy road?",
+      "language": "en",
+      "relevant": [
+        "08-en",
+        "08-ja"
+      ]
+    },
+    {
+      "id": "08-q3",
+      "text": "自転車が安全に止まるか確認する方法は？",
+      "language": "ja",
+      "relevant": [
+        "08-en",
+        "08-ja"
+      ]
+    },
+    {
+      "id": "08-q4",
+      "text": "車道に出る前の制動装置の点検は？",
+      "language": "ja",
+      "relevant": [
+        "08-en",
+        "08-ja"
+      ]
+    },
+    {
+      "id": "09-q1",
+      "text": "How do I prepare uncooked rice for a meal?",
+      "language": "en",
+      "relevant": [
+        "09-en",
+        "09-ja"
+      ]
+    },
+    {
+      "id": "09-q2",
+      "text": "What sequence produces freshly cooked grains?",
+      "language": "en",
+      "relevant": [
+        "09-en",
+        "09-ja"
+      ]
+    },
+    {
+      "id": "09-q3",
+      "text": "生米を食事用に炊く手順は？",
+      "language": "ja",
+      "relevant": [
+        "09-en",
+        "09-ja"
+      ]
+    },
+    {
+      "id": "09-q4",
+      "text": "炊きたてのご飯を作る流れは？",
+      "language": "ja",
+      "relevant": [
+        "09-en",
+        "09-ja"
+      ]
+    },
+    {
+      "id": "10-q1",
+      "text": "How can historical paper be protected from deterioration?",
+      "language": "en",
+      "relevant": [
+        "10-en",
+        "10-ja"
+      ]
+    },
+    {
+      "id": "10-q2",
+      "text": "What environmental controls preserve old manuscripts?",
+      "language": "en",
+      "relevant": [
+        "10-en",
+        "10-ja"
+      ]
+    },
+    {
+      "id": "10-q3",
+      "text": "古い紙資料の劣化を防ぐ方法は？",
+      "language": "ja",
+      "relevant": [
+        "10-en",
+        "10-ja"
+      ]
+    },
+    {
+      "id": "10-q4",
+      "text": "古文書を保存する環境条件は？",
+      "language": "ja",
+      "relevant": [
+        "10-en",
+        "10-ja"
+      ]
+    },
+    {
+      "id": "11-q1",
+      "text": "How do we undo a defective deployment?",
+      "language": "en",
+      "relevant": [
+        "11-en",
+        "11-ja"
+      ]
+    },
+    {
+      "id": "11-q2",
+      "text": "What should happen when the latest application build is unhealthy?",
+      "language": "en",
+      "relevant": [
+        "11-en",
+        "11-ja"
+      ]
+    },
+    {
+      "id": "11-q3",
+      "text": "不具合のあるデプロイを取り消すには？",
+      "language": "ja",
+      "relevant": [
+        "11-en",
+        "11-ja"
+      ]
+    },
+    {
+      "id": "11-q4",
+      "text": "最新バージョンが異常な場合の対応は？",
+      "language": "ja",
+      "relevant": [
+        "11-en",
+        "11-ja"
+      ]
+    },
+    {
+      "id": "12-q1",
+      "text": "What can passengers do when rail service stops?",
+      "language": "en",
+      "relevant": [
+        "12-en",
+        "12-ja"
+      ]
+    },
+    {
+      "id": "12-q2",
+      "text": "Where should travelers find replacement travel instructions?",
+      "language": "en",
+      "relevant": [
+        "12-en",
+        "12-ja"
+      ]
+    },
+    {
+      "id": "12-q3",
+      "text": "電車が運休した場合の移動手段は？",
+      "language": "ja",
+      "relevant": [
+        "12-en",
+        "12-ja"
+      ]
+    },
+    {
+      "id": "12-q4",
+      "text": "振替輸送の案内はどこで確認する？",
+      "language": "ja",
+      "relevant": [
+        "12-en",
+        "12-ja"
+      ]
+    },
+    {
+      "id": "13-q1",
+      "text": "Which metadata should accompany a research specimen?",
+      "language": "en",
+      "relevant": [
+        "13-en",
+        "13-ja"
+      ]
+    },
+    {
+      "id": "13-q2",
+      "text": "How can samples remain traceable in storage?",
+      "language": "en",
+      "relevant": [
+        "13-en",
+        "13-ja"
+      ]
+    },
+    {
+      "id": "13-q3",
+      "text": "研究試料の識別に必要な情報は？",
+      "language": "ja",
+      "relevant": [
+        "13-en",
+        "13-ja"
+      ]
+    },
+    {
+      "id": "13-q4",
+      "text": "保管した検体の追跡可能性を確保するには？",
+      "language": "ja",
+      "relevant": [
+        "13-en",
+        "13-ja"
+      ]
+    },
+    {
+      "id": "14-q1",
+      "text": "How can a deaf viewer follow spoken video content?",
+      "language": "en",
+      "relevant": [
+        "14-en",
+        "14-ja"
+      ]
+    },
+    {
+      "id": "14-q2",
+      "text": "What should be reviewed when generating captions automatically?",
+      "language": "en",
+      "relevant": [
+        "14-en",
+        "14-ja"
+      ]
+    },
+    {
+      "id": "14-q3",
+      "text": "聴覚障害のある視聴者が動画を理解するには？",
+      "language": "ja",
+      "relevant": [
+        "14-en",
+        "14-ja"
+      ]
+    },
+    {
+      "id": "14-q4",
+      "text": "自動字幕作成時に何を確認する？",
+      "language": "ja",
+      "relevant": [
+        "14-en",
+        "14-ja"
+      ]
+    },
+    {
+      "id": "15-q1",
+      "text": "How do employees claim back work-related purchases?",
+      "language": "en",
+      "relevant": [
+        "15-en",
+        "15-ja"
+      ]
+    },
+    {
+      "id": "15-q2",
+      "text": "What evidence is needed to repay an employee's business spending?",
+      "language": "en",
+      "relevant": [
+        "15-en",
+        "15-ja"
+      ]
+    },
+    {
+      "id": "15-q3",
+      "text": "業務で立て替えた費用を精算するには？",
+      "language": "ja",
+      "relevant": [
+        "15-en",
+        "15-ja"
+      ]
+    },
+    {
+      "id": "15-q4",
+      "text": "経費の払い戻しに必要な証明書類は？",
+      "language": "ja",
+      "relevant": [
+        "15-en",
+        "15-ja"
+      ]
+    },
+    {
+      "id": "16-q1",
+      "text": "How can I detect corruption after copying a file?",
+      "language": "en",
+      "relevant": [
+        "16-en",
+        "16-ja"
+      ]
+    },
+    {
+      "id": "16-q2",
+      "text": "What comparison verifies transferred bytes match the original?",
+      "language": "en",
+      "relevant": [
+        "16-en",
+        "16-ja"
+      ]
+    },
+    {
+      "id": "16-q3",
+      "text": "ファイル転送後の破損を検出するには？",
+      "language": "ja",
+      "relevant": [
+        "16-en",
+        "16-ja"
+      ]
+    },
+    {
+      "id": "16-q4",
+      "text": "送受信データが一致するか何を比較する？",
+      "language": "ja",
+      "relevant": [
+        "16-en",
+        "16-ja"
+      ]
+    },
+    {
+      "id": "17-q1",
+      "text": "How can indoor air be refreshed while students are present?",
+      "language": "en",
+      "relevant": [
+        "17-en",
+        "17-ja"
+      ]
+    },
+    {
+      "id": "17-q2",
+      "text": "What measures improve air exchange in a teaching room?",
+      "language": "en",
+      "relevant": [
+        "17-en",
+        "17-ja"
+      ]
+    },
+    {
+      "id": "17-q3",
+      "text": "授業中の室内空気を新鮮に保つには？",
+      "language": "ja",
+      "relevant": [
+        "17-en",
+        "17-ja"
+      ]
+    },
+    {
+      "id": "17-q4",
+      "text": "教室の空気の入れ替えを改善する方法は？",
+      "language": "ja",
+      "relevant": [
+        "17-en",
+        "17-ja"
+      ]
+    },
+    {
+      "id": "18-q1",
+      "text": "What should be done with a damaged fragile book?",
+      "language": "en",
+      "relevant": [
+        "18-en",
+        "18-ja"
+      ]
+    },
+    {
+      "id": "18-q2",
+      "text": "How should a loose cover be handled without causing further harm?",
+      "language": "en",
+      "relevant": [
+        "18-en",
+        "18-ja"
+      ]
+    },
+    {
+      "id": "18-q3",
+      "text": "壊れやすい本が破損したらどうする？",
+      "language": "ja",
+      "relevant": [
+        "18-en",
+        "18-ja"
+      ]
+    },
+    {
+      "id": "18-q4",
+      "text": "外れた表紙を傷めずに扱う方法は？",
+      "language": "ja",
+      "relevant": [
+        "18-en",
+        "18-ja"
+      ]
+    },
+    {
+      "id": "19-q1",
+      "text": "How do I confirm an image is in focus before filming?",
+      "language": "en",
+      "relevant": [
+        "19-en",
+        "19-ja"
+      ]
+    },
+    {
+      "id": "19-q2",
+      "text": "What procedure helps prevent blurry footage?",
+      "language": "en",
+      "relevant": [
+        "19-en",
+        "19-ja"
+      ]
+    },
+    {
+      "id": "19-q3",
+      "text": "撮影前にピントが合っているか確かめるには？",
+      "language": "ja",
+      "relevant": [
+        "19-en",
+        "19-ja"
+      ]
+    },
+    {
+      "id": "19-q4",
+      "text": "映像のぼけを防ぐ確認手順は？",
+      "language": "ja",
+      "relevant": [
+        "19-en",
+        "19-ja"
+      ]
+    },
+    {
+      "id": "20-q1",
+      "text": "How should I send an unwanted purchase back?",
+      "language": "en",
+      "relevant": [
+        "20-en",
+        "20-ja"
+      ]
+    },
+    {
+      "id": "20-q2",
+      "text": "Which document should I retain after handing over a return shipment?",
+      "language": "en",
+      "relevant": [
+        "20-en",
+        "20-ja"
+      ]
+    },
+    {
+      "id": "20-q3",
+      "text": "購入品を返送する手順は？",
+      "language": "ja",
+      "relevant": [
+        "20-en",
+        "20-ja"
+      ]
+    },
+    {
+      "id": "20-q4",
+      "text": "返品荷物を渡した後に保管する書類は？",
+      "language": "ja",
+      "relevant": [
+        "20-en",
+        "20-ja"
+      ]
+    },
+    {
+      "id": "21-q1",
+      "text": "How can a trial avoid predictable group assignment?",
+      "language": "en",
+      "relevant": [
+        "21-en",
+        "21-ja"
+      ]
+    },
+    {
+      "id": "21-q2",
+      "text": "How should participants be allocated without selection bias?",
+      "language": "en",
+      "relevant": [
+        "21-en",
+        "21-ja"
+      ]
+    },
+    {
+      "id": "21-q3",
+      "text": "試験の群分けを予測されないようにするには？",
+      "language": "ja",
+      "relevant": [
+        "21-en",
+        "21-ja"
+      ]
+    },
+    {
+      "id": "21-q4",
+      "text": "選択バイアスを抑える参加者の割付方法は？",
+      "language": "ja",
+      "relevant": [
+        "21-en",
+        "21-ja"
+      ]
+    },
+    {
+      "id": "22-q1",
+      "text": "How can I remove fingerprints from a notebook display?",
+      "language": "en",
+      "relevant": [
+        "22-en",
+        "22-ja"
+      ]
+    },
+    {
+      "id": "22-q2",
+      "text": "What precautions prevent damage during monitor cleaning?",
+      "language": "en",
+      "relevant": [
+        "22-en",
+        "22-ja"
+      ]
+    },
+    {
+      "id": "22-q3",
+      "text": "ノートパソコンの画面の指紋を除くには？",
+      "language": "ja",
+      "relevant": [
+        "22-en",
+        "22-ja"
+      ]
+    },
+    {
+      "id": "22-q4",
+      "text": "モニター清掃で破損を防ぐ注意点は？",
+      "language": "ja",
+      "relevant": [
+        "22-en",
+        "22-ja"
+      ]
+    },
+    {
+      "id": "23-q1",
+      "text": "How should I prepare to deliver a clear timed talk?",
+      "language": "en",
+      "relevant": [
+        "23-en",
+        "23-ja"
+      ]
+    },
+    {
+      "id": "23-q2",
+      "text": "How can rehearsal reveal problems in the flow of a speech?",
+      "language": "en",
+      "relevant": [
+        "23-en",
+        "23-ja"
+      ]
+    },
+    {
+      "id": "23-q3",
+      "text": "時間内に明確な発表を行う準備は？",
+      "language": "ja",
+      "relevant": [
+        "23-en",
+        "23-ja"
+      ]
+    },
+    {
+      "id": "23-q4",
+      "text": "スピーチの流れの問題を練習で見つけるには？",
+      "language": "ja",
+      "relevant": [
+        "23-en",
+        "23-ja"
+      ]
+    },
+    {
+      "id": "24-q1",
+      "text": "How can chilled food be protected when electricity fails?",
+      "language": "en",
+      "relevant": [
+        "24-en",
+        "24-ja"
+      ]
+    },
+    {
+      "id": "24-q2",
+      "text": "What should I check before keeping perishables after a blackout?",
+      "language": "en",
+      "relevant": [
+        "24-en",
+        "24-ja"
+      ]
+    },
+    {
+      "id": "24-q3",
+      "text": "停電中に冷蔵食品を守る方法は？",
+      "language": "ja",
+      "relevant": [
+        "24-en",
+        "24-ja"
+      ]
+    },
+    {
+      "id": "24-q4",
+      "text": "停電後に生鮮食品を残す前の確認は？",
+      "language": "ja",
+      "relevant": [
+        "24-en",
+        "24-ja"
+      ]
+    },
+    {
+      "id": "25-q1",
+      "text": "How can I find where an internet connection breaks?",
+      "language": "en",
+      "relevant": [
+        "25-en",
+        "25-ja"
+      ]
+    },
+    {
+      "id": "25-q2",
+      "text": "What sequence isolates a failure to resolve hostnames or reach a gateway?",
+      "language": "en",
+      "relevant": [
+        "25-en",
+        "25-ja"
+      ]
+    },
+    {
+      "id": "25-q3",
+      "text": "インターネット接続が切れる原因を調べる順序は？",
+      "language": "ja",
+      "relevant": [
+        "25-en",
+        "25-ja"
+      ]
+    },
+    {
+      "id": "25-q4",
+      "text": "名前解決やゲートウェイの障害を切り分けるには？",
+      "language": "ja",
+      "relevant": [
+        "25-en",
+        "25-ja"
+      ]
+    }
+  ]
+}

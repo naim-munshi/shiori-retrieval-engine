@@ -70,6 +70,7 @@ struct SearchView: View {
     @StateObject private var model = SearchModel()
     @State private var importing = false
     @State private var confirmErase = false
+    @State private var showingBenchmark = false
     var body: some View {
         NavigationStack {
             VStack(alignment:.leading,spacing:12) {
@@ -94,12 +95,13 @@ struct SearchView: View {
             }.padding().navigationTitle("Shiori")
                 .toolbar {
                     ToolbarItem(placement:.topBarTrailing){ Button("Import PDF"){ importing = true }.disabled(model.busy) }
-                    ToolbarItem(placement:.topBarLeading){ Button("Clear",role:.destructive){ confirmErase = true }.disabled(model.busy) }
+                    ToolbarItem(placement:.topBarLeading){ Menu("Tools"){ Button("Benchmark"){showingBenchmark = true}; Button("Clear active index",role:.destructive){confirmErase = true} }.disabled(model.busy) }
                 }
                 .fileImporter(isPresented:$importing,allowedContentTypes:[.pdf]) { result in
                     if case .success(let url) = result { Task { await model.ingest(url) } }
                 }
                 .confirmationDialog("Clear local index?",isPresented:$confirmErase,titleVisibility:.visible){ Button("Clear index",role:.destructive){ Task { await model.erase() } } }
+                .sheet(isPresented:$showingBenchmark){BenchmarkView()}
                 .task { await model.open() }
         }
     }
