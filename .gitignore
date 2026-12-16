@@ -9,3 +9,6 @@ models/
 *.mlpackage/
 *.mlmodelc/
 .DS_Store
+
+App/ModelAssets/*
+!App/ModelAssets/README.md

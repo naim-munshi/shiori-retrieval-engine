@@ -2,6 +2,7 @@ import SwiftUI
 import UniformTypeIdentifiers
 import ShioriCore
 import ShioriApple
+import CoreML
 
 @main struct ShioriApp: App {
     var body: some Scene { WindowGroup { SearchView() } }
@@ -11,6 +12,8 @@ import ShioriApple
     @Published var hits: [SearchHit] = []
     @Published var status = "Opening local index…"
     @Published var busy = true
+    @Published var mode: SearchMode = .lexical
+    @Published var semanticAvailable = false
     private var engine: SearchEngine?
     func open() async {
         guard engine == nil else { return }
@@ -21,9 +24,22 @@ import ShioriApple
             var directory = root
             var values = URLResourceValues(); values.isExcludedFromBackup = true
             try directory.setResourceValues(values)
-            let store = try SQLiteStore(url:root.appendingPathComponent("index.sqlite"))
-            let e = try SearchEngine(store:store); try await e.restore()
-            engine = e; status = "Offline · lexical mode (model not installed)"
+            var provider: CoreMLEmbedder?
+            var notice = "Offline · lexical mode (model not installed)"
+            if Bundle.main.url(forResource:"EncoderFP16",withExtension:"mlmodelc") != nil {
+                do {
+                    provider = try await ModelAssets.load(bundle:.main,variant:.fp16)
+                    semanticAvailable = true
+                    mode = .hybrid
+                    notice = "Offline · hybrid mode (model smoke parity passed)"
+                } catch {
+                    notice = "Offline · lexical only (model validation failed)"
+                }
+            }
+            let file = provider.map { "semantic-" + $0.modelID + ".sqlite" } ?? "index.sqlite"
+            let store = try SQLiteStore(url:root.appendingPathComponent(file))
+            let e = try SearchEngine(store:store,provider:provider); try await e.restore()
+            engine = e; status = notice
         } catch { status = "Local index unavailable." }
     }
     func ingest(_ url: URL) async {
@@ -34,13 +50,13 @@ import ShioriApple
             let rows = try await Task.detached(priority:.userInitiated){ try PDFIngest.passages(from:url) }.value
             guard let first = rows.first else { throw ShioriError.unsupportedDocument }
             try await engine.replace(documentID:first.documentID,passages:rows)
-            hits = []; status = "Indexed \(rows.count) passages · lexical mode"
+            hits = []; status = "Indexed \(rows.count) passages · local index"
         } catch { status = "Import failed: use an unlocked text-based PDF under 25 MB." }
     }
     func search() async {
         guard !busy, let engine else { return }
         busy = true; defer { busy = false }
-        do { hits = try await engine.search(query); status = "\(hits.count) local matches" }
+        do { hits = try await engine.search(query,mode:mode); status = "\(hits.count) local matches" }
         catch { hits = []; status = "Search failed. Enter a valid query." }
     }
     func erase() async {
@@ -62,6 +78,11 @@ struct SearchView: View {
                 HStack {
                     TextField("Search English / 日本語",text:$model.query).textFieldStyle(.roundedBorder).onSubmit { Task { await model.search() } }
                     Button("Search"){ Task { await model.search() } }.disabled(model.busy || model.query.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty)
+                }
+                if model.semanticAvailable {
+                    Picker("Search mode",selection:$model.mode) {
+                        ForEach(SearchMode.allCases,id:\.rawValue) { mode in Text(mode.rawValue.capitalized).tag(mode) }
+                    }.pickerStyle(.segmented).disabled(model.busy)
                 }
                 List(model.hits) { hit in
                     VStack(alignment:.leading,spacing:6) {

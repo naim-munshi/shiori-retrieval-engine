@@ -1,0 +1,1 @@
+Local build-time model assets go here: EncoderFP16.mlpackage, vocab.txt and parity.json from the pinned conversion script. Optionally include EncoderINT8.mlpackage for profiling. Never commit model weights or private data. The app validates token IDs and reference embedding cosine before enabling hybrid mode.
