@@ -9,3 +9,5 @@
 The Core ML workflow is a reproducible macOS smoke test, not a physical-device benchmark or quality evaluation. Model revision is resolved once per run and recorded. Before final release pin the accepted exact revision, freeze a rights-cleared evaluation corpus, and repeat the experiments on the target iPhone.
 
 Prototype evaluation v1: 100 authored text records and 100 questions, separate from the two-query smoke test. No independent judgments or real PDFs are implied. Model revision is now pinned. The shared benchmark runs actual Core ML embeddings and reports per-language metrics; physical-device run and external validity remain separate gates.
+
+Verified authored 100-query results and limitations: see docs/RELEASE_STATUS.md and evaluation/results/macos-authored-v1.json. This does not close independently judged real-PDF or physical-device gates.

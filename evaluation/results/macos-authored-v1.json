@@ -1,0 +1,241 @@
+{
+  "source_commit": "6a747880980daa74eb458611ed1268007e298354",
+  "workflow_run": 49748688749,
+  "job": 153254481853,
+  "reports": [
+    {
+      "compute_configuration": "all",
+      "fixture": "authored-en-ja-v1",
+      "hardware": "arm64",
+      "indexing_ms": 8030.627291,
+      "metrics": [
+        {
+          "empty_results": 1,
+          "hit_at_5": 0.63,
+          "language": "all",
+          "mode": "lexical",
+          "mrr_at_5": 0.4809999999999999,
+          "p50_ms": 0.133084,
+          "p95_ms": 0.513084,
+          "queries": 100,
+          "recall_at_5": 0.315
+        },
+        {
+          "empty_results": 1,
+          "hit_at_5": 0.48,
+          "language": "en",
+          "mode": "lexical",
+          "mrr_at_5": 0.31733333333333336,
+          "p50_ms": 0.078541,
+          "p95_ms": 0.103209,
+          "queries": 50,
+          "recall_at_5": 0.24
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.78,
+          "language": "ja",
+          "mode": "lexical",
+          "mrr_at_5": 0.6446666666666667,
+          "p50_ms": 0.417291,
+          "p95_ms": 0.566125,
+          "queries": 50,
+          "recall_at_5": 0.39
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.91,
+          "language": "all",
+          "mode": "dense",
+          "mrr_at_5": 0.6765000000000001,
+          "p50_ms": 74.529209,
+          "p95_ms": 86.109958,
+          "queries": 100,
+          "recall_at_5": 0.785
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.92,
+          "language": "en",
+          "mode": "dense",
+          "mrr_at_5": 0.6719999999999999,
+          "p50_ms": 74.656459,
+          "p95_ms": 90.015375,
+          "queries": 50,
+          "recall_at_5": 0.79
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.9,
+          "language": "ja",
+          "mode": "dense",
+          "mrr_at_5": 0.6809999999999999,
+          "p50_ms": 74.502166,
+          "p95_ms": 83.353,
+          "queries": 50,
+          "recall_at_5": 0.78
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.83,
+          "language": "all",
+          "mode": "hybrid",
+          "mrr_at_5": 0.6288333333333335,
+          "p50_ms": 75.320083,
+          "p95_ms": 88.727541,
+          "queries": 100,
+          "recall_at_5": 0.425
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.72,
+          "language": "en",
+          "mode": "hybrid",
+          "mrr_at_5": 0.5236666666666666,
+          "p50_ms": 75.326334,
+          "p95_ms": 86.682125,
+          "queries": 50,
+          "recall_at_5": 0.38
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.94,
+          "language": "ja",
+          "mode": "hybrid",
+          "mrr_at_5": 0.7339999999999999,
+          "p50_ms": 75.311292,
+          "p95_ms": 91.767667,
+          "queries": 50,
+          "recall_at_5": 0.47
+        }
+      ],
+      "model": "bfe45d0732ca50787611c0fe107ba278c7f3f889-EncoderFP16",
+      "model_asset_bytes": 269758339,
+      "model_load_ms": 1239.111042,
+      "os": "Version 15.8.3 (Build 24H241)",
+      "passages": 100,
+      "platform": "macOS",
+      "resident_memory_bytes_after": 124534784,
+      "thermal_after": 0,
+      "thermal_before": 0,
+      "warning": "Authored fixture, not independently judged. Query timings include tokenization and inference for dense/hybrid, exclude PDF import, SQLite and UI. RSS snapshot is not peak memory. Compute configuration is not operation residency."
+    },
+    {
+      "compute_configuration": "all",
+      "fixture": "authored-en-ja-v1",
+      "hardware": "arm64",
+      "indexing_ms": 7587.854084,
+      "metrics": [
+        {
+          "empty_results": 1,
+          "hit_at_5": 0.63,
+          "language": "all",
+          "mode": "lexical",
+          "mrr_at_5": 0.4809999999999999,
+          "p50_ms": 0.127125,
+          "p95_ms": 0.516917,
+          "queries": 100,
+          "recall_at_5": 0.315
+        },
+        {
+          "empty_results": 1,
+          "hit_at_5": 0.48,
+          "language": "en",
+          "mode": "lexical",
+          "mrr_at_5": 0.31733333333333336,
+          "p50_ms": 0.080291,
+          "p95_ms": 0.113042,
+          "queries": 50,
+          "recall_at_5": 0.24
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.78,
+          "language": "ja",
+          "mode": "lexical",
+          "mrr_at_5": 0.6446666666666667,
+          "p50_ms": 0.39325,
+          "p95_ms": 0.548125,
+          "queries": 50,
+          "recall_at_5": 0.39
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.9,
+          "language": "all",
+          "mode": "dense",
+          "mrr_at_5": 0.6656666666666666,
+          "p50_ms": 75.254375,
+          "p95_ms": 83.261083,
+          "queries": 100,
+          "recall_at_5": 0.785
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.9,
+          "language": "en",
+          "mode": "dense",
+          "mrr_at_5": 0.6653333333333333,
+          "p50_ms": 75.075708,
+          "p95_ms": 87.642458,
+          "queries": 50,
+          "recall_at_5": 0.78
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.9,
+          "language": "ja",
+          "mode": "dense",
+          "mrr_at_5": 0.6659999999999999,
+          "p50_ms": 75.254375,
+          "p95_ms": 83.261083,
+          "queries": 50,
+          "recall_at_5": 0.79
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.81,
+          "language": "all",
+          "mode": "hybrid",
+          "mrr_at_5": 0.6251666666666668,
+          "p50_ms": 75.010333,
+          "p95_ms": 90.830541,
+          "queries": 100,
+          "recall_at_5": 0.415
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.7,
+          "language": "en",
+          "mode": "hybrid",
+          "mrr_at_5": 0.5329999999999999,
+          "p50_ms": 74.978417,
+          "p95_ms": 98.896917,
+          "queries": 50,
+          "recall_at_5": 0.37
+        },
+        {
+          "empty_results": 0,
+          "hit_at_5": 0.92,
+          "language": "ja",
+          "mode": "hybrid",
+          "mrr_at_5": 0.7173333333333332,
+          "p50_ms": 75.073416,
+          "p95_ms": 89.279,
+          "queries": 50,
+          "recall_at_5": 0.46
+        }
+      ],
+      "model": "bfe45d0732ca50787611c0fe107ba278c7f3f889-EncoderINT8",
+      "model_asset_bytes": 135451385,
+      "model_load_ms": 1032.465375,
+      "os": "Version 15.8.3 (Build 24H241)",
+      "passages": 100,
+      "platform": "macOS",
+      "resident_memory_bytes_after": 152076288,
+      "thermal_after": 0,
+      "thermal_before": 0,
+      "warning": "Authored fixture, not independently judged. Query timings include tokenization and inference for dense/hybrid, exclude PDF import, SQLite and UI. RSS snapshot is not peak memory. Compute configuration is not operation residency."
+    }
+  ]
+}

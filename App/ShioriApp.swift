@@ -30,8 +30,8 @@ import CoreML
                 do {
                     provider = try await ModelAssets.load(bundle:.main,variant:.fp16)
                     semanticAvailable = true
-                    mode = .hybrid
-                    notice = "Offline · hybrid mode (model smoke parity passed)"
+                    mode = .dense
+                    notice = "Offline · dense mode (model smoke parity passed)"
                 } catch {
                     notice = "Offline · lexical only (model validation failed)"
                 }
